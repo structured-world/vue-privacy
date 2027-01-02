@@ -513,6 +513,11 @@ What the library does not cover (unmarked scripts, data sent before a withdrawal
 
 - [vue-privacy-worker](https://github.com/structured-world/vue-privacy-worker) — Cloudflare Worker for server-side consent storage
 
+## Funding
+
+[Donate to Structured World](https://sw.foundation/donate?repo=structured-world%2Fvue-privacy)
+to support open source development.
+
 ## License
 
 Apache 2.0 — see [LICENSE](LICENSE)
